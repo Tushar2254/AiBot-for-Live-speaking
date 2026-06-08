@@ -1,0 +1,136 @@
+.speak-page {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 64px);
+  padding: 0;
+  max-width: 100%;
+}
+
+.speak-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1.5rem 2rem 0;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.speak-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.speak-sub {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  margin-top: 0.2rem;
+}
+
+.speak-timer-badge {
+  background: rgba(16,185,129,0.12);
+  border: 1px solid rgba(16,185,129,0.3);
+  border-radius: 20px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--accent-green);
+  flex-shrink: 0;
+}
+
+/* Character buttons */
+.speak-chars {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  padding: 1rem 2rem 0;
+  flex-shrink: 0;
+}
+
+.speak-char-btn {
+  padding: 0.4rem 0.9rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.speak-char-btn:hover { border-color: var(--accent); color: var(--text-primary); }
+.speak-char-btn.active {
+  background: rgba(99,102,241,0.15);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Controls row */
+.speak-controls-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 2rem 0;
+  flex-shrink: 0;
+}
+
+.tts-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  border: 1px solid var(--border);
+}
+
+.tts-toggle.on  { background: rgba(6,182,212,0.12); border-color: rgba(6,182,212,0.3); color: var(--accent-teal); }
+.tts-toggle.off { background: var(--bg-card); color: var(--text-muted); }
+
+.end-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  background: rgba(16,185,129,0.1);
+  border: 1px solid rgba(16,185,129,0.3);
+  border-radius: 20px;
+  color: var(--accent-green);
+  font-size: 0.82rem;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.end-btn:hover { background: rgba(16,185,129,0.2); }
+
+/* Chat area */
+.speak-chat-wrap {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  margin: 0.75rem 0 0;
+  border-top: 1px solid var(--border);
+}
+
+/* Recorder bar */
+.speak-recorder-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.2rem 2rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg-secondary);
+  flex-shrink: 0;
+}
+
+.speak-processing {
+  font-size: 0.85rem;
+  color: var(--accent);
+  font-weight: 600;
+  animation: fadeInUp 0.3s ease;
+}
